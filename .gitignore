@@ -1,0 +1,5 @@
+.vercel
+.env*
+node_modules
+Trip_26.xlsx
+Trip_26_*.json
